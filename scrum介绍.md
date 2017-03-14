@@ -31,3 +31,7 @@ sprint是scrum的核心，长度为一个月或更短，他除了本身作为一
 一组为当前sprint选出来的产品待办列表，同时加上交付产品增量和实现sprint目标的计划
 ## 增量
 是一个sprint完成的所有产品待办列表项的总和，以及之前所有sprint所产生的增量的价值总和；在sprint的最后，新的增量必须是完成的，无论最后是否发布，增量必须可用
+
+
+# 参考文档
+[Scrum指南](http://www.scrumguides.org/docs/scrumguide/v2016/2016-Scrum-Guide-Chinese-Simplified.pdf)
